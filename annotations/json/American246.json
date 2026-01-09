@@ -1,0 +1,1 @@
+[{"name": "license-plate", "pose": "Unspecified", "truncated": 0, "difficult": 0, "occluded": 0, "bndbox": {"xmin": 357, "xmax": 385, "ymin": 280, "ymax": 319}}, {"name": "vehicle", "pose": "Unspecified", "truncated": 0, "difficult": 0, "occluded": 0, "bndbox": {"xmin": 23, "xmax": 409, "ymin": 105, "ymax": 371}}]

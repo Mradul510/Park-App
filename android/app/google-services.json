@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "617080148316",
+    "project_id": "parkingapp-b39f5",
+    "storage_bucket": "parkingapp-b39f5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:617080148316:android:590d9d0255b04235897199",
+        "android_client_info": {
+          "package_name": "com.company.parkingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdtB6vcpq9ugDEI06TXDtLH6yN5JfQWWE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

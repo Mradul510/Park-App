@@ -1,0 +1,18 @@
+<annotation>
+    <folder>images</folder>
+    <filename>324.jpg</filename>
+    <size>
+        <width>2048</width>
+        <height>2048</height>
+        <!-- <depth>3</depth> -->
+    </size>
+    <object>
+        <name>number_plate</name>
+        <bndbox>
+            <xmin>10</xmin>
+            <ymin>238</ymin>
+            <xmax>653</xmax>
+            <ymax>806</ymax>
+        </bndbox>
+    </object>
+</annotation>
